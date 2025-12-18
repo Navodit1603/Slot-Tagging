@@ -13,7 +13,7 @@ example:
 ---
 
 ## Task Overview
-The purpose of this assignment is **slot tagging** a user’s prompt related to questions about movies. The goal is to identify and classify named entities within user queries by assigning each word a label that indicates its semantic type, such as movie names, directors, actors, genres, or countries.
+The purpose is **slot tagging** a user’s prompt related to questions about movies. The goal is to identify and classify named entities within user queries by assigning each word a label that indicates its semantic type, such as movie names, directors, actors, genres, or countries.
 
 For example:
 
